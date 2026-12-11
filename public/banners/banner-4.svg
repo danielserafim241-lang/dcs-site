@@ -1,0 +1,15 @@
+<svg width="1920" height="700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad4" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#E17F0D;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2FA6A8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3F4C6B;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="700" fill="url(#grad4)"/>
+  <ellipse cx="300" cy="350" rx="400" ry="300" fill="#2FA6A8" opacity="0.15"/>
+  <text x="15%" y="35%" dominant-baseline="middle" text-anchor="start" font-family="system-ui" font-size="42" font-weight="bold" fill="white">Multi-Projeto</text>
+  <text x="15%" y="45%" dominant-baseline="middle" text-anchor="start" font-family="system-ui" font-size="22" fill="white" opacity="0.9">Gerencie múltiplos projetos, versões e histórico</text>
+  <rect x="15%" y="58%" width="240" height="56" rx="28" fill="white" fill-opacity="0.2" stroke="white" stroke-width="2"/>
+  <text x="15%" y="61.5%" dominant-baseline="middle" text-anchor="start" font-family="system-ui" font-size="18" font-weight="bold" fill="white">Saiba Mais</text>
+</svg>
